@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도서관 관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <a href="book.html">국립행복도서관</a>
+        </div>
+        <div class="header-menu">
+            <a href="#login-modal" class="util-btn">로그인</a>
+            <a href="#signup-modal" class="util-btn">회원가입</a>
+            <button id="theme-btn" class="util-btn">다크모드</button>
+            <a href="book.html">Home</a>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="site.html">사이트 소개</a>
+        <a href="search.html">자료 검색</a>
+        <a href="recommend.html" class="new-menu"> 이달의 추천 도서</a>
+        <a href="qna.html"> QnA / 공지사항 </a>
+        <a href="book.html">Home</a>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="space-box">
+                <h3>
+                    전 세계 60개국, 6억 시청자,<br>
+                    600만 독자를 사로잡은 최고의 과학책!
+                </h3>
+                <h2>
+                    칼 세이건이 펼쳐 보이는<br>
+                    대우주의 신비
+                </h2>
+                <p>
+                    우리도 코스모스의 일부이다. 이것은 결코 시적수사가 아니다.<br>
+                    인간과 우주는 가장 근본적인 의미에서 연결돼 있다.<br>
+                    인류는 코스모스에서 태어났으며 인류의 장차 운명도 코스모스와<br>
+                    깊게 관련돼 있다. 인류 진화의 역사에 있었던 대사건들뿐 아니라<br>
+                    아주 사소하고 하찮은 일들까지도 따지고 보면 하나같이 우리를<br>
+                    둘러싼 우주의 기원에 그 뿌리가 닿아 있다. 독자들은 이 책에서<br>
+                    우주적 관점에서 본 인간의 본질과 만날게 될 것이다.
+                </p>
+                <h4> - 칼세이건 - </h4>
+                <img src="cosmos.jpg" alt="추천 도서">
+            </div>
+        </div>
+    </main>
+    
+    <!-- 로그인 -->
+    <div id="login-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>로그인</h3>
+            <form id="login-form" action="#">
+                <div class="input-group">
+                    <input type="text" id="login-id" placeholder="아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="아이디는 영문 대소문자와 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="captcha-box">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>로봇이 아닙니다.</span>
+                    </label>
+                    <div class="captcha-logo">
+                        <span class="icon">↻</span>
+                        <small>reCAPTCHA</small>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!-- 회원가입 -->
+    <div id="signup-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>회원가입</h3>
+            <form id="signup-form" action="#">
+                <div class="input-group required-box">
+                    <input type="text" id="signup-id" placeholder="사용할 아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="영문, 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw-confirm" placeholder="비밀번호 확인" required>
+                </div>
+                <div class="input-group required-box">
+                    <input type="text" id="signup-name" placeholder="이름 (한글/영문)" required pattern="^[가-힣a-zA-Z]+$" title="이름은 한글이나 영문으로만 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="email" id="signup-email" placeholder="이메일 (예: test@example.com)" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="signup-phone" placeholder="전화번호 (선택 사항)">
+                </div>
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

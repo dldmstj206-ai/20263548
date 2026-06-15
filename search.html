@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도서관 관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <a href="book.html">국립행복도서관</a>
+        </div>
+        <div class="header-menu">
+            <a href="#login-modal" class="util-btn">로그인</a>
+            <a href="#signup-modal" class="util-btn">회원가입</a>
+            <button id="theme-btn" class="util-btn">다크모드</button>
+            <a href="book.html">Home</a>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="site.html">사이트 소개</a>
+        <a href="search.html">자료 검색</a>
+        <a href="recommend.html" class="new-menu"> 이달의 추천 도서</a>
+        <a href="qna.html"> QnA / 공지사항 </a>
+        <a href="book.html">Home</a>
+    </nav>
+
+    <main>
+        <div class="search-page-wrap">
+            <h2>자료 검색</h2>
+            <p class="page-desc">찾으시는 도서의 제목, 저자, 발행처를 검색해 보세요.</p>
+            <div class="detail-search-box">
+                <form action="#">
+                    <select name="search-type" class="search-select">
+                        <option value="title">책제목</option>
+                        <option value="author">저자</option>
+                        <option value="publisher">발행처</option>
+                    </select>
+                    <input type="text" placeholder="검색어를 입력하세요" class="search-input-main">
+                    <button type="submit" class="search-btn-main">검색</button>
+                </form>
+            </div>
+            <div class="popular-keywords">
+                <strong>🔥 실시간 인기 검색어 : </strong>
+                <a href="#">#파이썬</a>
+                <a href="#">#인공지능</a>
+                <a href="#">#웹프로그래밍</a>
+                <a href="#">#데이터분석</a>
+                <a href="#">#알고리즘</a>
+            </div>
+            <div class="search-tips">
+                <h3>💡 도서 검색 팁</h3>
+                <ul>
+                    <li><strong>띄어쓰기:</strong> 단어와 단어 사이를 띄어 쓰시면 더 정확한 검색이 가능합니다. (예: 인공 지능)</li>
+                    <li><strong>키워드 검색:</strong> 정확한 책 제목을 모를 때는 생각나는 핵심 단어만 입력해 보세요.</li>
+                    <li><strong>조건 변경:</strong> 특정 출판사의 책을 찾고 싶을 때는 검색 조건을 '발행처'로 변경해 주세요.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- 로그인 -->
+    <div id="login-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>로그인</h3>
+            <form id="login-form" action="#">
+                <div class="input-group">
+                    <input type="text" id="login-id" placeholder="아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="아이디는 영문 대소문자와 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="captcha-box">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>로봇이 아닙니다.</span>
+                    </label>
+                    <div class="captcha-logo">
+                        <span class="icon">↻</span>
+                        <small>reCAPTCHA</small>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!-- 회원가입 -->
+    <div id="signup-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>회원가입</h3>
+            <form id="signup-form" action="#">
+                <div class="input-group required-box">
+                    <input type="text" id="signup-id" placeholder="사용할 아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="영문, 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw-confirm" placeholder="비밀번호 확인" required>
+                </div>
+                <div class="input-group required-box">
+                    <input type="text" id="signup-name" placeholder="이름 (한글/영문)" required pattern="^[가-힣a-zA-Z]+$" title="이름은 한글이나 영문으로만 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="email" id="signup-email" placeholder="이메일 (예: test@example.com)" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="signup-phone" placeholder="전화번호 (선택 사항)">
+                </div>
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

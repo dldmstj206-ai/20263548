@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도서관 관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <a href="book.html">국립행복도서관</a>
+        </div>
+        <div class="header-menu">
+            <a href="#login-modal" class="util-btn">로그인</a>
+            <a href="#signup-modal" class="util-btn">회원가입</a>
+            <button id="theme-btn" class="util-btn">다크모드</button>
+            <a href="book.html">Home</a>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="site.html">사이트 소개</a>
+        <a href="search.html">자료 검색</a>
+        <a href="recommend.html" class="new-menu"> 이달의 추천 도서</a>
+        <a href="qna.html"> QnA / 공지사항 </a>
+        <a href="book.html">Home</a>
+    </nav>
+
+    <main>
+        <div class="main-wrap">
+            <div class="left-section">
+                
+                <!-- 검색창 -->
+                <div class="search-section">
+                    <h1>어떤 책을 찾으시나요?</h1>
+                    <div class="search-area">
+                        <form action="#">
+                            <input type="text" placeholder="도서명, 저자, 출판사를 입력하세요">
+                            <input type="submit" value="검색">
+                        </form>
+                    </div>
+                </div>
+
+                <div class="new-arrival-section">
+                    <h3>✨ 이달의 신간 도서</h3>
+                    <div class="new-book-list">
+                        <div class="new-book-item">
+                            <img src="img/new_1.png" alt="신간 1">
+                            <p class="title">ETS 토익 기출보카(VOCA)</p>
+                        </div>
+                        <div class="new-book-item">
+                            <img src="img/new_2.png" alt="신간 2">
+                            <p class="title">상처와 결별하기</p>
+                        </div>
+                        <div class="new-book-item">
+                            <img src="img/new_3.png" alt="신간 3">
+                            <p class="title">도둑맞은 집중력</p>
+                        </div>
+                    </div>
+                </div> 
+                
+            </div>
+
+            <div class="bestseller-widget">
+                <ul class="bestseller-tabs">
+                    <li class="tab-btn active" data-target="list-domestic">국내 도서</li>
+                    <li class="tab-btn" data-target="list-foreign">해외 도서</li>
+                </ul>
+        
+                <ul class="bestseller-list" id="list-domestic">
+                    <li>
+                        <div class="rank-box">1</div>
+                        <div class="book-cover"><img src="img/bestseller1.jpg" alt="책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">나의 첫 번째 부동산 교과서</p>
+                            <p class="author">송희구 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">2</div>
+                        <div class="book-cover"><img src="img/bestseller2.jpg" alt="책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">슈퍼개미 이정윤의 성장주 집중 투자</p>
+                            <p class="author">이정윤 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">3</div>
+                        <div class="book-cover"><img src="img/bestseller4.jpg" alt="책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">안녕이라 그랬어</p>
+                            <p class="author">김애란 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">4</div>
+                        <div class="book-cover"><img src="img/bestseller5.jpg" alt="책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">품격 있는 대화를 위한 지식 브리핑</p>
+                            <p class="author">김진 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">5</div>
+                        <div class="book-cover"><img src="img/bestseller6.png" alt="책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">이병한의 대한민국 탐문</p>
+                            <p class="author">이병한 저자</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <ul class="bestseller-list" id="list-foreign" style="display: none;">
+                    <li>
+                        <div class="rank-box">1</div>
+                        <div class="book-cover"><img src="img/bestseller2.jpg" alt="해외책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">내면 근력</p>
+                            <p class="author">짐 머피 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">2</div>
+                        <div class="book-cover"><img src="img/bestseller7.png" alt="해외책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">원더</p>
+                            <p class="author">R. J. 팔라시오 저자</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="rank-box">3</div>
+                        <div class="book-cover"><img src="img/bestseller8.png" alt="해외책 표지"></div>
+                        <div class="book-info">
+                            <p class="title">Charlotte's Web </p>
+                            <p class="author">엘윈 브룩스 화이트 저자</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <aside class="footer-ad-banner">
+            <img src="img/add_low.png" alt="2026 서울국제도서전 리미티드 에디션 광고">
+        </aside>
+        
+    </main>
+
+    <!-- 로그인 -->
+    <div id="login-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>로그인</h3>
+            <form id="login-form" action="#">
+                <div class="input-group">
+                    <input type="text" id="login-id" placeholder="아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="아이디는 영문 대소문자와 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="captcha-box">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>로봇이 아닙니다.</span>
+                    </label>
+                    <div class="captcha-logo">
+                        <span class="icon">↻</span>
+                        <small>reCAPTCHA</small>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!-- 회원가입 -->
+    <div id="signup-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>회원가입</h3>
+            <form id="signup-form" action="#">
+                <div class="input-group required-box">
+                    <input type="text" id="signup-id" placeholder="사용할 아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="영문, 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw-confirm" placeholder="비밀번호 확인" required>
+                </div>
+                <div class="input-group required-box">
+                    <input type="text" id="signup-name" placeholder="이름 (한글/영문)" required pattern="^[가-힣a-zA-Z]+$" title="이름은 한글이나 영문으로만 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="email" id="signup-email" placeholder="이메일 (예: test@example.com)" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="signup-phone" placeholder="전화번호 (선택 사항)">
+                </div>
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!--광고 팝업창-->
+    <div id="ad-popup" class="popup-overlay">
+        <div class="popup-content">
+        
+        <div class="popup-body">
+            <img src="book.jpg" alt="책 이미지" class="ad-image">
+            
+            <div class="text-container">
+                <div class="main-text">
+                    <h2>입소문 있는<br>꼭 읽어야 하는 행복의 문장들</h2>
+                    <p class="subtitle">출간 즉시 화제의 베스트셀러</p>
+                </div>
+            
+                <div class="sub-text">
+                    <p>"행복할거야 이래도 되나 싶을 정도로"</p>
+                    <p>일홍 에세이 | 부크럼 </p>
+                </div>
+            </div>
+        </div> <div class="popup-footer">
+                <label>
+                    <input type="checkbox" id="hide-today-checkbox"> 오늘 하루 보지 않기
+                </label>
+                <button id="close-popup-btn">닫기</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

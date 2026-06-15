@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도서관 관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <a href="book.html">국립행복도서관</a>
+        </div>
+        <div class="header-menu">
+            <a href="#login-modal" class="util-btn">로그인</a>
+            <a href="#signup-modal" class="util-btn">회원가입</a>
+            <button id="theme-btn" class="util-btn">다크모드</button>
+            <a href="book.html">Home</a>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="site.html">사이트 소개</a>
+        <a href="search.html">자료 검색</a>
+        <a href="recommend.html" class="new-menu"> 이달의 추천 도서</a>
+        <a href="qna.html"> QnA / 공지사항 </a>
+        <a href="book.html">Home</a>
+    </nav>
+
+
+    <main>
+        <h2>자주 묻는 질문 (Q&A)</h2>
+        <p class="page-desc">
+            도서관 이용과 관련하여 가장 많이 묻는 질문들을 모았습니다.<br>
+            원하는 질문을 클릭하여 답변을 확인해 보세요.
+        </p>
+
+        <div class="qa-list">
+            <div class="qa-item">
+                <div class="qa-question">도서 대출은 한 번에 몇 권까지 가능한가요?</div>
+                <div class="qa-answer"><p>A. 1인당 최대 5권까지 대출이 가능하며, 기본 대출 기간은 14일입니다. 우수 회원의 경우 최대 7권까지 대출하실 수 있습니다.</p></div>
+            </div>
+
+            <div class="qa-item">
+                <div class="qa-question">모바일 이용증은 어떻게 발급 받나요?</div>
+                <div class="qa-answer"><p>A. 모바일 앱을 다운로드 후 로그인하시면 자동 발급됩니다.</p></div>
+            </div>
+
+            <div class="qa-item">
+                <div class="qa-question">협약도서관은 어떻게 알 수 있나요?</div>
+                <div class="qa-answer"><p>A. 홈페이지 상단 [이용 안내] > [협약도서관 안내] 메뉴에서 확인하실 수 있습니다.</p></div>
+            </div>
+
+            <div class="qa-item">
+                <div class="qa-question">온라인원문보기 뷰어는 어떻게 설치하나요?</div>
+                <div class="qa-answer"><p>A. 원문보기 아이콘을 클릭하시면 설치 페이지로 자동 연결되며, 안내에 따라 설치를 진행해 주세요.</p></div>
+            </div>
+
+            <div class="qa-item">
+                <div class="qa-question">14세 미만 이용자도 회원가입 시 아이핀(I-PIN) 인증이 필요한가요?</div>
+                <div class="qa-answer"><p>A. 네, 14세 미만 이용자도 본인 확인을 위해 아이핀 인증 또는 보호자(법정대리인)의 휴대폰 인증이 필요합니다.</p></div>
+            </div>
+
+            <div class="qa-item">
+                <div class="qa-question">회원가입 시 본인인증을 거쳐야 하는 이유가 무엇입니까?</div>
+                <div class="qa-answer"><p>A. 안전한 도서 대출 및 도서관 서비스 제공을 위해 최소한의 실명 확인 절차를 거치고 있습니다.</p></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 로그인 -->
+    <div id="login-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>로그인</h3>
+            <form id="login-form" action="#">
+                <div class="input-group">
+                    <input type="text" id="login-id" placeholder="아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="아이디는 영문 대소문자와 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="captcha-box">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>로봇이 아닙니다.</span>
+                    </label>
+                    <div class="captcha-logo">
+                        <span class="icon">↻</span>
+                        <small>reCAPTCHA</small>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!-- 회원가입 -->
+    <div id="signup-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>회원가입</h3>
+            <form id="signup-form" action="#">
+                <div class="input-group required-box">
+                    <input type="text" id="signup-id" placeholder="사용할 아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="영문, 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw-confirm" placeholder="비밀번호 확인" required>
+                </div>
+                <div class="input-group required-box">
+                    <input type="text" id="signup-name" placeholder="이름 (한글/영문)" required pattern="^[가-힣a-zA-Z]+$" title="이름은 한글이나 영문으로만 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="email" id="signup-email" placeholder="이메일 (예: test@example.com)" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="signup-phone" placeholder="전화번호 (선택 사항)">
+                </div>
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

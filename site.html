@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도서관 관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <a href="book.html">국립행복도서관</a>
+        </div>
+        <div class="header-menu">
+            <a href="#login-modal" class="util-btn">로그인</a>
+            <a href="#signup-modal" class="util-btn">회원가입</a>
+            <button id="theme-btn" class="util-btn">다크모드</button>
+            <a href="book.html">Home</a>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="site.html">사이트 소개</a>
+        <a href="search.html">자료 검색</a>
+        <a href="recommend.html" class="new-menu"> 이달의 추천 도서</a>
+        <a href="qna.html"> QnA / 공지사항 </a>
+        <a href="book.html">Home</a>
+    </nav>
+
+    <main>
+        <div class="about-container">
+            <h2>국립행복도서관</h2>
+            <h3>컴퓨터소프트웨어공학과 20263548 이은서 </h3>
+            
+            <div class="about-content">
+                <p><span class="highlight-text">행복을 찾아주는 도서관, 국립행복도서관에 오신 것을 환영합니다.</span></p>
+                <p>안녕하세요 저는 사이트 개발자 컴퓨터소프트웨어공학과 이은서입니다. 
+                    저는 누구나 직관적으로 도서를 검색하고, 체계적으로 도서관 서비스를 이용할 수 있도록 효율적인 디지털 플랫폼이 필요하다고 생각하여 이 사이트를 기획하게 되었습니다. 
+                    이 사이트는 누구나 자유롭게 지식을 탐구하고, 다양한 책 속에서 새로운 세상을 만날 수 있는 열린 공간입니다. 바쁜 현대인의 삶 속에서 독서가 잠시나마 일상에서 벗어나 온전한 휴식과 행복을 누리는 시간이 되기를 바라는 마음으로 <span class="highlight-text"> 행복도서관 </span>을 경험해보세요.</p>
+                <p>많은 사랑을 받고있는 베스트셀러부터 재밌고 새로운 신간도서까지 </span> 지금 만나보세요!</p>
+            </div>
+            
+            <a href="book.html" class="back-btn" style="margin-top: 40px;">
+            </a>
+        </div>
+    </main>
+    
+    <!-- 로그인 -->
+    <div id="login-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>로그인</h3>
+            <form id="login-form" action="#">
+                <div class="input-group">
+                    <input type="text" id="login-id" placeholder="아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="아이디는 영문 대소문자와 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="captcha-box">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>로봇이 아닙니다.</span>
+                    </label>
+                    <div class="captcha-logo">
+                        <span class="icon">↻</span>
+                        <small>reCAPTCHA</small>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <!-- 회원가입 -->
+    <div id="signup-modal" class="modal-wrap">
+        <div class="modal-box">
+            <h3>회원가입</h3>
+            <form id="signup-form" action="#">
+                <div class="input-group required-box">
+                    <input type="text" id="signup-id" placeholder="사용할 아이디 (영문/숫자 4~12자)" required pattern="[a-zA-Z0-9]{4,12}" title="영문, 숫자 4~12자리로 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw" placeholder="비밀번호 (6자 이상)" required minlength="6" title="비밀번호는 6자리 이상 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="password" id="signup-pw-confirm" placeholder="비밀번호 확인" required>
+                </div>
+                <div class="input-group required-box">
+                    <input type="text" id="signup-name" placeholder="이름 (한글/영문)" required pattern="^[가-힣a-zA-Z]+$" title="이름은 한글이나 영문으로만 입력해주세요.">
+                </div>
+                <div class="input-group required-box">
+                    <input type="email" id="signup-email" placeholder="이메일 (예: test@example.com)" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="signup-phone" placeholder="전화번호 (선택 사항)">
+                </div>
+                <button type="submit" class="submit-btn">가입하기</button>
+            </form>
+            <a href="#" class="close-btn">닫기</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
